@@ -46,7 +46,7 @@ class MQTTConfig:
     """MQTT broker and topic settings for ESP32 telemetry."""
 
     broker_host: str = "broker.hivemq.com"
-    broker_port: int = 1883
+    broker_port: int = 8883
     topic: str = "nilpeter/m01/motor/telemetry"
     client_id: str = "nilpeter-dashboard-m01"
     keepalive: int = 60

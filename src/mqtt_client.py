@@ -83,7 +83,15 @@ class MQTTTelemetryClient:
             client.on_connect = on_connect
             client.on_disconnect = on_disconnect
             client.on_message = on_message
-            client.connect(self.config.broker_host, self.config.broker_port, self.config.keepalive)
+            # Enable TLS encryption for secure MQTT connection
+            client.tls_set()
+
+            # Connect to MQTT broker
+            client.connect(
+            self.config.broker_host,
+            self.config.broker_port,
+            self.config.keepalive
+)
             client.loop_start()
             self._client = client
 
