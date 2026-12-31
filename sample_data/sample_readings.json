@@ -1,0 +1,90 @@
+[
+  {
+    "machine_id": "M-01",
+    "ax": 0.14,
+    "ay": -0.09,
+    "az": 9.81,
+    "temperature": 44.2,
+    "current": 4.35,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:00:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": -0.18,
+    "ay": 0.12,
+    "az": 9.84,
+    "temperature": 45.6,
+    "current": 4.60,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:01:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": 2.45,
+    "ay": -1.60,
+    "az": 10.90,
+    "temperature": 50.8,
+    "current": 5.20,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:02:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": 4.30,
+    "ay": 3.10,
+    "az": 12.60,
+    "temperature": 53.1,
+    "current": 5.55,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:03:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": 0.22,
+    "ay": -0.15,
+    "az": 9.82,
+    "temperature": 71.5,
+    "current": 6.10,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:04:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": 0.19,
+    "ay": 0.14,
+    "az": 9.80,
+    "temperature": 83.4,
+    "current": 6.40,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:05:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": 0.28,
+    "ay": -0.21,
+    "az": 9.88,
+    "temperature": 57.9,
+    "current": 9.25,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:06:00Z",
+    "source": "simulation"
+  },
+  {
+    "machine_id": "M-01",
+    "ax": 4.55,
+    "ay": -3.80,
+    "az": 13.70,
+    "temperature": 84.8,
+    "current": 9.65,
+    "sensors": {"mpu6050_ok": true, "ds18b20_ok": true, "current_pot_ok": true},
+    "timestamp": "2026-12-31T10:07:00Z",
+    "source": "simulation"
+  }
+]
