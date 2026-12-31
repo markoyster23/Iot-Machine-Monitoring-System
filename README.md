@@ -1,4 +1,4 @@
-# NILPETER | Smart IoT Motor Health Monitoring System
+# Smart IoT Motor Health Monitoring System
 
 > **Accuracy & Scope Notice:** This project is a Wokwi/software student proof-of-concept inspired by industrial printing machinery. It is **not** an official Nilpeter production system or a real industrial motor. Motor current is **simulated** using a potentiometer (`0–10 A`, not an ACS712 sensor), MPU6050 acceleration readings are simulated sensor readings (not verified industrial vibration measurements), and outputs do **not** claim predictive maintenance or confirmed motor fault detection.
 
