@@ -45,7 +45,7 @@ class MQTTTelemetryClient:
         with self._lock:
             return self._last_message_time
 
-    def connect(self, timeout_sec: float = 4.0) -> bool:
+    def connect(self, timeout_sec: float = 15.0) -> bool:
         """Attempt to connect to the configured MQTT broker without faking success."""
         self.disconnect()
         with self._lock:
